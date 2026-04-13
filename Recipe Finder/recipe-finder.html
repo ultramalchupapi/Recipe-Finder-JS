@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Outfit:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <title>Recipe Finder</title>
+    <link rel="stylesheet" href="recipe-finder.css">
+</head>
+<body>
+    <form class="form">
+        <h1 class="website-title"><i class="fa-solid fa-utensils"></i>Recipe Finder</h1>
+        <p class="subheader">Find delicious recipes from around the world</p>
+        <p class="database-link">Data from <a href="https://www.themealdb.com/" target="_blank">TheMealDB</a> 👨‍🍳</p>
+        
+        <div class="search-container">
+            <input type="text" placeholder="Search for meal..." class="search-input">
+            <button type="submit"><i class="fa-solid fa-magnifying-glass"></i> Search</button>            
+        </div>
+
+        <div class="error-text hidden">
+            <p>No recipe found for "jdhh". Try another search term</p>
+        </div>
+        <span class="search-results-text">Search results for "chicken"</span>
+        <div class="recipe-list-container">
+
+            <div class="empty-list">
+                    <i class="fa-brands fa-themeisle"></i>
+                    <span>No list to show current</span>
+            </div>
+            
+
+        </div>
+        <div class='meal-details-container'>
+           <div class="meal-details hidden">
+            <button class="back-btn"><i class="fa-solid fa-arrow-left-long"></i> Back to recipes</button>
+            <img src="#" alt="meal image">
+            <h2 class="meal-detail-title">Meal Title</h2>
+            <div class="meal-category">Chicken</div>
+            <h4><i class="fa-brands fa-readme"></i> Instructions</h4>
+            <p class="meal-instructions">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Possimus nemo veniam nisi, fugit laudantium deserunt iusto sapiente quaerat fugiat quae dignissimos vero, cupiditate incidunt harum accusamus exercitationem eum architecto quidem.</p>
+            <h4 class="Ingredients-heading">Ingredients</h4>
+            <ul class="Ingredients-list">
+                <li><i class="fa-solid fa-circle-check"></i>1.2kg chicken</li>
+                <li><i class="fa-solid fa-circle-check"></i>1.2kg chicken</li>
+                <li><i class="fa-solid fa-circle-check"></i>1.2kg chicken</li>
+                <li><i class="fa-solid fa-circle-check"></i>1.2kg chicken</li>
+                <li><i class="fa-solid fa-circle-check"></i>1.2kg chicken</li>
+                <li><i class="fa-solid fa-circle-check"></i>1.2kg chicken</li>
+                <li><i class="fa-solid fa-circle-check"></i>1.2kg chicken</li>
+                <li><i class="fa-solid fa-circle-check"></i>1.2kg chicken</li>
+            </ul>
+            <button class="video-link"><a href="" target="_blank"><i class="fa-brands fa-youtube"></i> Watch Video</a></button>
+        </div> 
+        </div>
+        
+    </form>
+</body>
+<script src="recipe-finder.js"></script>
+</html>
